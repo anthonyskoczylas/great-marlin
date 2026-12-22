@@ -35,13 +35,15 @@
   .rvw-by .rvw-note{margin-top:16px;font-size:1rem}
   .rvw-by .xlink{display:inline-block;margin-top:18px}
   @media(max-width:760px){.rvw{grid-template-columns:1fr;gap:22px}}
-  .gst{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(28px,4vw,48px) clamp(18px,2.4vw,36px);border-top:4px solid var(--tower);padding-top:clamp(28px,4vh,44px)}
-  .gst .rvw-stars{color:var(--pacific-bar);gap:3px;margin-bottom:12px}
+  .gst{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(28px,4vw,48px) clamp(18px,2.4vw,36px);border-top:4px solid var(--hull);padding-top:clamp(28px,4vh,44px)}
+  .gst .rvw-stars{color:var(--flag-on-light);gap:3px;margin-bottom:12px}
   .gst .rvw-stars svg{width:16px;height:16px}
   .gst b{display:block;font-size:1.125rem;line-height:1.3}
-  .gst p{margin-top:6px;color:var(--soft-on-dark);line-height:1.45}
+  .gst p{margin-top:6px;color:var(--soft-on-light);line-height:1.45}
   .gst-foot{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;margin-top:clamp(36px,6vh,60px)}
-  .gst-foot p{color:var(--soft-on-dark);max-width:44ch}
+  .gst-foot .btn-ink{background:var(--hull);border-color:var(--hull);color:var(--tower)}
+  .gst-foot .btn-ink:hover{background:var(--flag-on-light);border-color:var(--flag-on-light)}
+  .gst-foot p{color:var(--soft-on-light);max-width:44ch}
   @media(max-width:1000px){.gst{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:760px){.gst{grid-template-columns:1fr 1fr}.gst p{font-size:1rem}}
 </style>
@@ -97,27 +99,7 @@
     </div>
   </header>
 
-  <section class="band" id="reviews">
-    <div class="shell">
-      <div class="sec-head"><h2 class="d sec-title">From the cockpit</h2></div>
-      <ul class="rvw-list">
-        <li class="rvw">
-          <div>
-            <div class="rvw-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 15l-5.2 2.8 1-5.9L1.5 7.8l5.9-.8z" fill="currentColor"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 15l-5.2 2.8 1-5.9L1.5 7.8l5.9-.8z" fill="currentColor"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 15l-5.2 2.8 1-5.9L1.5 7.8l5.9-.8z" fill="currentColor"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 15l-5.2 2.8 1-5.9L1.5 7.8l5.9-.8z" fill="currentColor"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 15l-5.2 2.8 1-5.9L1.5 7.8l5.9-.8z" fill="currentColor"/></svg></div>
-            <blockquote cite="https://fishingbooker.com/charters/view/44436">&#8220;An unforgettable fishing trip, highly recommend!&#8221;</blockquote>
-          </div>
-          <div class="rvw-by">
-            <b>Josue, Puerto Rico</b>
-            <p>Secluded beach and fishing, 7 hours<br>September 2025</p>
-            <p class="rvw-note">Verified guest. This trip ran before the current owners took over the boat.</p>
-            <a class="xlink" href="https://fishingbooker.com/charters/view/44436" target="_blank" rel="noopener">Read it on FishingBooker</a>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band band-deep" id="google">
+  <section class="band" id="google">
     <div class="shell">
       <div class="sec-head"><h2 class="d sec-title">On Google</h2><p class="sec-sub lbl">The short version, in our words</p></div>
       <ul class="gst">
@@ -173,7 +155,7 @@
         </li>
       </ul>
       <div class="gst-foot">
-        <a class="btn btn-flag" href="https://www.google.com/maps?cid=1511183908819849397" target="_blank" rel="noopener">Read them on Google</a>
+        <a class="btn btn-ink" href="https://www.google.com/maps?cid=1511183908819849397" target="_blank" rel="noopener">Read them on Google</a>
         <p>Some of these guests are friends of the crew.</p>
       </div>
     </div>
